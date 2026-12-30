@@ -1,0 +1,1 @@
+- This contains the Screenshots of the three pages of the dashboard.
