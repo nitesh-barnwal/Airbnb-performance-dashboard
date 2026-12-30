@@ -16,7 +16,6 @@ An interactive Power BI dashboard analysing Airbnb's global performance across 1
 - [Project Workflow](#-project-workflow)
 - [Key Learnings](#-key-learnings)
 - [Project Files](#-project-files)
-- [Dashboard Demo](#-dashboard-demo)
 - [Acknowledgements](#-acknowledgements)
 - [Author](#-author)
 
@@ -189,16 +188,7 @@ airbnb-performance-dashboard/
 │   ├── Overview_page_screenshot.png
 │   ├── Rating_page_screenshot.png
 │   └── Reviews_page_screenshot.png
-│
-└── demo/
-    └── dashboard-demo.mp4
 ```
-
-## 🎥 Dashboard Demo
-
-Watch the interactive dashboard demonstration:
-
-**[▶️ View Dashboard Demo](ADD_VIDEO_LINK_HERE)**
 
 ## 🙌 Acknowledgements
 
