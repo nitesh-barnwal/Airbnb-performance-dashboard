@@ -208,7 +208,8 @@ This is a tutorial-guided practice project developed to strengthen my understand
 B.Tech CSE | Aspiring Data Analyst
 
 - GitHub: [nitesh-barnwal](https://github.com/nitesh-barnwal)
-- LinkedIn: [Nitesh Barnwal](https://lnkd.in/p/dRrK7Vhc)
+- LinkedIn: [Nitesh Barnwal](https://www.linkedin.com/in/nitesh-barnwal/)
+- [LinkedIn Project Post](https://lnkd.in/p/dRrK7Vhc)
 
 ---
 
