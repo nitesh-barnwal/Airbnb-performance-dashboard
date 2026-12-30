@@ -42,7 +42,7 @@ This dashboard brings these aspects together in an interactive format to make th
 
 ### Page 1 – Global Performance & Listing Growth
 
-![Global Airbnb Performance Dashboard](screenshots/overview-page.png)
+![Global Airbnb Performance Dashboard](screenshots/Overview_page_screenshot.png)
 
 This page provides an overview of Airbnb's global performance through key metrics and historical listing trends.
 
@@ -54,7 +54,7 @@ This page provides an overview of Airbnb's global performance through key metric
 
 ### Page 2 – Market Share & Ratings
 
-![Airbnb Market Share and Ratings Dashboard](screenshots/market-analysis-page.png)
+![Airbnb Market Share and Ratings Dashboard](screenshots/Ratings_page_screenshot.png)
 
 This page focuses on comparing Airbnb's performance across different cities.
 
@@ -67,7 +67,7 @@ This page focuses on comparing Airbnb's performance across different cities.
 
 ### Page 3 – Reviews & Host Verification
 
-![Airbnb Reviews and Host Verification Dashboard](screenshots/reviews-and-trust-page.png)
+![Airbnb Reviews and Host Verification Dashboard](screenshots/Reviews_page_screenshot.png)
 
 This page explores guest review behaviour, review seasonality, and host verification.
 
@@ -186,9 +186,9 @@ airbnb-performance-dashboard/
 ├── Airbnb_Performance_Dashboard.pbix
 │
 ├── screenshots/
-│   ├── overview-page.png
-│   ├── market-analysis-page.png
-│   └── reviews-and-trust-page.png
+│   ├── Overview_page_screenshot.png
+│   ├── Rating_page_screenshot.png
+│   └── Reviews_page_screenshot.png
 │
 └── demo/
     └── dashboard-demo.mp4
