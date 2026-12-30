@@ -2,6 +2,11 @@
 
 An interactive Power BI dashboard analysing Airbnb's global performance across 10 cities, focusing on listing growth, market share, pricing, customer ratings, review trends, and host verification.
 
+## 📂 Power BI File
+
+- [Download Power BI Dashboard (.pbix)](YOUR_GOOGLE_DRIVE_LINK)
+- [View Dashboard Demo](YOUR_VIDEO_LINK)
+
 ## 📌 Table of Contents
 
 - [Project Overview](#-project-overview)
