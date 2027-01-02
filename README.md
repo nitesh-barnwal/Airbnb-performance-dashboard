@@ -5,7 +5,7 @@ An interactive Power BI dashboard analysing Airbnb's global performance across 1
 ## 📂 Power BI File
 
 - [Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1yh33CmlY4fexvgkd8ysldfJx05fpqpO6/view?usp=sharing)
-- [View Dashboard Demo](https://lnkd.in/p/dRrK7Vhc)
+- [View Dashboard Demo](https://drive.google.com/file/d/1aNth--QJAsdywAObkdiMog0jipurIyjF/view?usp=sharing)
 
 ## 📌 Table of Contents
 
